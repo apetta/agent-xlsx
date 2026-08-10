@@ -1,3 +1,5 @@
+
+
 # agent-xlsx
 
 [![PyPI](https://img.shields.io/pypi/v/agent-xlsx)](https://pypi.org/project/agent-xlsx/)
@@ -75,10 +77,12 @@ Without a licence, Aspose runs in **evaluation mode** (watermarks on rendered im
 agent-xlsx license --set /path/to/Aspose.Cells.lic
 ```
 
-Or via environment variable:
+Or via environment variables:
 
 ```bash
 export ASPOSE_LICENSE_PATH=/path/to/Aspose.Cells.lic
+# Or provide base64-encoded licence data (useful for CI/CD pipelines):
+# export ASPOSE_LICENSE_DATA=<base64_content>
 ```
 
 ### Optional: LibreOffice (free fallback for `screenshot` and `recalc`)
